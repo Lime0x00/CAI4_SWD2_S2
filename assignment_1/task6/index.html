@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+  </head>
+  <body>
+    <header>
+      <h1>Dashboard</h1>
+      <search>
+        <form
+          action="index.html"
+          method="GET"
+          enctype="application/x-www-form-urlencoded"
+        >
+          <input
+            type="text"
+            name="query"
+            placeholder="Search..."
+            aria-label="Search"
+          />
+          <button type="submit">Search</button>
+        </form>
+      </search>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="profile.html">Profile</a></li>
+          <li><a href="settings.html">Settings</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <h2>Welcome to Your Dashboard</h2>
+        <p>Here you can find an overview of your activities and settings.</p>
+      </section>
+      <section>
+        <h2>Recent Activities</h2>
+        <ul>
+          <li>Activity 1</li>
+          <li>Activity 2</li>
+          <li>Activity 3</li>
+        </ul>
+        <aside>
+          <h3>Notifications</h3>
+          <ul>
+            <li>You have 3 new messages.</li>
+            <li>Your profile was viewed 10 times today.</li>
+            <li>Update available for your application.</li>
+          </ul>
+        </aside>
+      </section>
+      <section>
+        <h2>Settings Overview</h2>
+        <p>Manage your account settings and preferences here.</p>
+      </section>
+      <section>
+        <h2>Recent Transactions</h2>
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Description</th>
+              <th>Amount</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2024-06-01</td>
+              <td>Payment to ABC Corp</td>
+              <td>$150.00</td>
+              <td>Completed</td>
+            </tr>
+            <tr>
+              <td>2024-06-03</td>
+              <td>Refund from XYZ Inc</td>
+              <td>$75.00</td>
+              <td>Pending</td>
+            </tr>
+            <tr>
+              <td>2024-06-05</td>
+              <td>Subscription Renewal</td>
+              <td>$20.00</td>
+              <td>Completed</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section>
+        <h2>Quick Access Cards</h2>
+        <div class="card-container">
+          <article class="card">
+            <h3>Card 1</h3>
+            <p>This is a brief description of Card 1.</p>
+            <button>Action 1</button>
+          </article>
+          <article class="card">
+            <h3>Card 2</h3>
+            <p>This is a brief description of Card 2.</p>
+            <button>Action 2</button>
+          </article>
+          <article class="card">
+            <h3>Card 3</h3>
+            <p>This is a brief description of Card 3.</p>
+            <button>Action 3</button>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2024 Your Company. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

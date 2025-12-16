@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <main>
+      <form action="" method="POST" enctype="application/x-www-form-urlencoded">
+        <fieldset>
+          <legend>Basic info</legend>
+          <div class="form-input">
+            <label for="email-address">Email address</label>
+            <input
+              id="email-address"
+              name="email"
+              type="email"
+              pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$"
+              required
+              aria-required="true"
+              aria-invalid="false"
+            />
+          </div>
+          <div class="form-input">
+            <label for="phone-number">Phone number</label>
+            <input
+              id="phone-number"
+              name="phone"
+              type="text"
+              pattern="^(\+201|01|00201)[0-2,5]{1}[0-9]{8}$"
+              required
+              aria-required="true"
+              aria-invalid="false"
+            />
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Additonal info</legend>
+          <div class="form-input">
+            <label for="date">Date</label>
+            <input id="date" name="date" type="date" aria-invalid="false" />
+          </div>
+          <div class="form-input">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              aria-invalid="false"
+            ></textarea>
+          </div>
+        </fieldset>
+        <div class="form-actions">
+          <button type="reset" aria-describedby="reset-desc">Reset</button>
+          <p id="reset-desc" hidden>All form inputs will be emptied</p>
+          <button type="submit" aria-describedby="submit-desc">Submit</button>
+          <p id="submit-desc" hidden>
+            The form data will be sent to the server for processing
+          </p>
+        </div>
+      </form>
+    </main>
+  </body>
+</html>
