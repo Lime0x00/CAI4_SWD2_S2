@@ -1,0 +1,74 @@
+1. Build a Website with 3 Sections
+
+Requirements:
+	•	Header (logo + nav links)
+	•	Main section (two articles)
+	•	Footer (contact information)
+Use semantic tags:
+<header> <nav> <main> <section> <article> <footer>
+
+2. Build a Table with Student Grades
+
+Requirements:
+	•	Table with header row
+	•	Columns: Name, Math, Science, English
+	•	Use <thead>, <tbody>, <tr>, <th>, <td>
+	•	Add a caption
+
+
+3. Build a Full HTML Landing Page Structure
+
+Requirements:
+	•	Navbar with links (Home, About, Services, Contact)
+	•	Hero section with big heading + button
+	•	Services section (3 service cards)
+	•	Testimonials section
+	•	Footer with social icons
+
+
+
+4. Create an Accessible Form With Validations
+
+Requirements:
+	•	<label for=""> for all inputs
+	•	Email input with pattern
+	•	Phone number input with pattern
+	•	Date picker
+	•	Textarea
+	•	Required fields
+	•	Fieldset + legend
+	•	Add aria attributes (aria-describedby, aria-invalid)
+
+
+
+5. Build a Multi-Page Website With Proper Semantic Structure
+
+Create a 3-page website:
+	•	index.html
+	•	about.html
+	•	contact.html
+
+Requirements:
+	•	Use semantic tags everywhere: header, nav, aside, main, article, section, figure, footer
+	•	Reusable navigation bar on all pages
+	•	Add breadcrumb navigation on About and Contact pages
+	•	Add skip-to-content link (for accessibility)
+	•	Add structured metadata inside <head>:
+	•	Meta description
+	•	Canonical link
+	•	OG tags (title, description, image)
+
+
+
+6. Create a Dashboard Layout Using Only HTML (No CSS/JS)
+
+Focus on clean structure only (CSS will be added later).
+
+Requirements:
+	•	Sidebar navigation with groups (using <nav> and <ul>)
+	•	Header with search box
+	•	Cards section (use <section> and <article>)
+	•	Notifications widget (<aside>)
+	•	Table for latest transactions
+
+Uses proper HTML semantics to layout a dashboard without any styling.

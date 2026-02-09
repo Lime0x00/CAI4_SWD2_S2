@@ -1,0 +1,288 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #01012a;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  width: 1100px;
+}
+
+.flex-row {
+  display: flex;
+  align-items: center;
+}
+
+.space-between {
+  justify-content: space-between;
+}
+
+.center {
+  justify-content: center;
+}
+
+nav {
+  margin-bottom: 40px;
+  padding: 10px 0;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sun-icon {
+  color: #ffb703;
+  font-size: 1.5rem;
+}
+
+.units-btn {
+  background-color: #1e1f30;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.search-section {
+  text-align: center;
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.search-section h1 {
+  margin: 40px 0;
+  font-size: 2.5rem;
+}
+
+.search-section form {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.search-bar {
+  background-color: #24243b;
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  border-radius: 10px;
+  min-width: 30vw;
+  gap: 15px;
+}
+
+.search-bar svg {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+}
+
+.search-bar input {
+  background: transparent;
+  border: none;
+  color: white;
+  flex-grow: 1;
+  font-size: 1rem;
+  outline: none;
+}
+
+.search-bar input::placeholder {
+  color: #edeaea;
+}
+
+.search-section button {
+  background: #4756da;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.dashboard {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.left-panel {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.right-panel {
+  flex: 1;
+  background-color: #262641;
+  border-radius: 20px;
+  padding: 20px;
+  height: 100%;
+}
+
+.current-weather-card {
+  background: linear-gradient(135deg, #4c6ef5 0%, #3b2a95 100%);
+  border-radius: 20px;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 250px;
+  position: relative;
+}
+
+.city-info h2 {
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+}
+
+.city-info p {
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+.temp-display {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.big-sun {
+  font-size: 4rem;
+}
+
+.big-temp {
+  font-size: 6rem;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  background-color: #262641;
+  padding: 20px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: fit-content;
+}
+
+.stat-title {
+  color: white;
+  font-size: 1rem;
+  margin: 8px 0;
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: 500;
+  margin: 8px 0;
+}
+
+.daily-section h3 {
+  margin-bottom: 15px;
+}
+
+.daily-row {
+  display: flex;
+  gap: 15px;
+}
+
+.day-card {
+  background-color: #262641;
+  flex: 1;
+  padding: 15px 20px;
+  border-radius: 16px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  align-items: center;
+}
+
+.day-name {
+  font-size: 1rem;
+}
+
+.day-icon {
+  font-size: 2.5rem;
+}
+
+.day-temp {
+  font-size: 0.9rem;
+  display: flex;
+  gap: 8px;
+}
+
+.temp-high {
+  font-weight: bold;
+}
+
+.temp-low {
+  color: #888;
+}
+
+.hourly-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.hourly-header select {
+  background: #25263a;
+  color: white;
+  border: none;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.hour-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 10px;
+  border: 1px solid #373752;
+  background-color: #2f2f4a;
+  border-radius: 5px;
+  margin: 8px 0;
+}
+
+.hour-row:last-child {
+  border-bottom: none;
+}
+
+.hour-time {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 80px;
+}
+
+.hour-temp {
+  font-weight: bold;
+}
